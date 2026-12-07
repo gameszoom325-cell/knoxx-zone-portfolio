@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600" fill="none">
+  <rect width="1200" height="1600" fill="#0E0E11"/>
+  <rect x="36" y="36" width="1128" height="1528" stroke="#2A2A30" stroke-width="2"/>
+  <text x="72" y="92" fill="#CCFF00" font-family="monospace" font-size="18" font-weight="700">PRESENTATION MOCKUP // FLUTTER V1.5.0 ARCHITECTURE</text>
+  <line x1="36" y1="124" x2="1164" y2="124" stroke="#2A2A30" stroke-width="2"/>
+
+  <!-- Embedded real app icon backdrop & visual frame -->
+  <rect x="72" y="164" width="1056" height="580" fill="#131316" stroke="#2A2A30"/>
+  <circle cx="600" cy="454" r="210" fill="#CCFF00" fill-opacity="0.08" stroke="#CCFF00" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="600" cy="454" r="160" fill="#18181C" stroke="#2A2A30" stroke-width="2"/>
+  <image href="/projects/cinematic-icon.png" x="490" y="344" width="220" height="220" preserveAspectRatio="xMidYMid slice"/>
+  <text x="600" y="654" text-anchor="middle" fill="#F5F5F7" font-family="sans-serif" font-size="44" font-weight="700">Cinematic Music Player</text>
+  <text x="600" y="700" text-anchor="middle" fill="#A1A1AA" font-family="monospace" font-size="18">IMPELLER GLSL 460 · GAPLESS AUDIO · FIREBASE CLOUD SYNC</text>
+
+  <!-- 4-Tab Nav Spec from README -->
+  <text x="72" y="810" fill="#CCFF00" font-family="monospace" font-size="18" font-weight="700">4-TAB STREAMLINED NAVIGATION</text>
+  <rect x="72" y="838" width="246" height="128" fill="#18181C" stroke="#2A2A30"/>
+  <text x="96" y="886" fill="#CCFF00" font-family="monospace" font-size="15">01 / HOME</text>
+  <text x="96" y="924" fill="#F5F5F7" font-family="sans-serif" font-size="22" font-weight="600">Recent &amp; Shaders</text>
+
+  <rect x="342" y="838" width="246" height="128" fill="#18181C" stroke="#2A2A30"/>
+  <text x="366" y="886" fill="#CCFF00" font-family="monospace" font-size="15">02 / LIBRARY</text>
+  <text x="366" y="924" fill="#F5F5F7" font-family="sans-serif" font-size="22" font-weight="600">Local Audio Index</text>
+
+  <rect x="612" y="838" width="246" height="128" fill="#18181C" stroke="#2A2A30"/>
+  <text x="636" y="886" fill="#CCFF00" font-family="monospace" font-size="15">03 / WEB MP3</text>
+  <text x="636" y="924" fill="#F5F5F7" font-family="sans-serif" font-size="22" font-weight="600">Ad-Blocked Capture</text>
+
+  <rect x="882" y="838" width="246" height="128" fill="#18181C" stroke="#2A2A30"/>
+  <text x="906" y="886" fill="#CCFF00" font-family="monospace" font-size="15">04 / SETTINGS</text>
+  <text x="906" y="924" fill="#F5F5F7" font-family="sans-serif" font-size="22" font-weight="600">Cloud Sync &amp; Updates</text>
+
+  <!-- Verified Binary Artifacts -->
+  <rect x="72" y="1020" width="1056" height="480" fill="#18181C" stroke="#2A2A30"/>
+  <text x="112" y="1078" fill="#CCFF00" font-family="monospace" font-size="18" font-weight="700">VERIFIED GITHUB RELEASE BINARIES (V1.5.0)</text>
+  <line x1="112" y1="1104" x2="1088" y2="1104" stroke="#2A2A30"/>
+
+  <rect x="112" y="1142" width="976" height="84" fill="#131316" stroke="#2A2A30"/>
+  <text x="142" y="1194" fill="#F5F5F7" font-family="monospace" font-size="22">CinematicMusicPlayerSetup-v1.5.0.exe</text>
+  <text x="1056" y="1194" text-anchor="end" fill="#CCFF00" font-family="monospace" font-size="20">WINDOWS · 36.67 MB</text>
+
+  <rect x="112" y="1248" width="976" height="84" fill="#131316" stroke="#2A2A30"/>
+  <text x="142" y="1300" fill="#F5F5F7" font-family="monospace" font-size="22">CinematicMusicPlayer-Windows-v1.5.0.zip</text>
+  <text x="1056" y="1300" text-anchor="end" fill="#A1A1AA" font-family="monospace" font-size="20">PORTABLE · 53.25 MB</text>
+
+  <rect x="112" y="1354" width="976" height="84" fill="#131316" stroke="#CCFF00"/>
+  <text x="142" y="1406" fill="#F5F5F7" font-family="monospace" font-size="22">CinematicMusicPlayer-v1.5.0.apk</text>
+  <text x="1056" y="1406" text-anchor="end" fill="#CCFF00" font-family="monospace" font-size="20">ANDROID · 71.99 MB</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <rect width="1600" height="900" fill="#0E0E11"/>
+  <rect x="48" y="48" width="1504" height="804" stroke="#2A2A30" stroke-width="2"/>
+  <rect x="48" y="48" width="1504" height="64" fill="#131316" stroke="#2A2A30" stroke-width="2"/>
+  <text x="80" y="88" fill="#CCFF00" font-family="monospace" font-size="18" font-weight="700">PRESENTATION MOCKUP // ARCHITECTURE PREVIEW (NO REPO SCREENSHOT)</text>
+  <text x="1480" y="88" text-anchor="end" fill="#A1A1AA" font-family="monospace" font-size="18">RAGVIEWS · PYTHON + FAISS + RAGAS</text>
+
+  <!-- Sidebar Panel -->
+  <rect x="80" y="148" width="360" height="668" fill="#18181C" stroke="#2A2A30" stroke-width="1.5"/>
+  <text x="110" y="192" fill="#CCFF00" font-family="monospace" font-size="16" font-weight="700">KNOWLEDGE BASE (app.py)</text>
+  <line x1="110" y1="212" x2="410" y2="212" stroke="#2A2A30"/>
+  <rect x="110" y="238" width="300" height="92" fill="#131316" stroke="#71717A" stroke-dasharray="6 6"/>
+  <text x="132" y="278" fill="#F5F5F7" font-family="sans-serif" font-size="18" font-weight="600">Upload .txt / .pdf Docs</text>
+  <text x="132" y="306" fill="#A1A1AA" font-family="monospace" font-size="14">RecursiveCharacterTextSplitter</text>
+
+  <text x="110" y="380" fill="#A1A1AA" font-family="monospace" font-size="14">INDEXED SOURCES</text>
+  <rect x="110" y="400" width="300" height="48" fill="#1F1F24" stroke="#2A2A30"/>
+  <text x="128" y="430" fill="#F5F5F7" font-family="monospace" font-size="15">data/rag_overview.txt</text>
+  <rect x="110" y="460" width="300" height="48" fill="#1F1F24" stroke="#2A2A30"/>
+  <text x="128" y="490" fill="#F5F5F7" font-family="monospace" font-size="15">data/ragas_metrics.txt</text>
+  <rect x="110" y="520" width="300" height="48" fill="#1F1F24" stroke="#2A2A30"/>
+  <text x="128" y="550" fill="#F5F5F7" font-family="monospace" font-size="15">data/vector_search.txt</text>
+
+  <rect x="110" y="616" width="300" height="168" fill="#131316" stroke="#2A2A30"/>
+  <text x="128" y="652" fill="#CCFF00" font-family="monospace" font-size="14">PIPELINE SPECS</text>
+  <text x="128" y="684" fill="#F5F5F7" font-family="monospace" font-size="14">chunk_size: 500 · overlap: 50</text>
+  <text x="128" y="712" fill="#A1A1AA" font-family="monospace" font-size="14">embed: text-embedding-3-small</text>
+  <text x="128" y="740" fill="#A1A1AA" font-family="monospace" font-size="14">llm: gpt-4o-mini (temp=0.0)</text>
+  <text x="128" y="768" fill="#A1A1AA" font-family="monospace" font-size="14">retriever: FAISS top-k = 4</text>
+
+  <!-- Main Architecture Flow -->
+  <text x="484" y="182" fill="#F5F5F7" font-family="sans-serif" font-size="38" font-weight="700">RAG Eval Search Engine</text>
+  <text x="484" y="216" fill="#A1A1AA" font-family="sans-serif" font-size="18">Deterministic retrieval, prompt injection sanitization, strict grounding &amp; Ragas QA evaluation.</text>
+
+  <!-- 4 Pipeline Nodes -->
+  <rect x="484" y="256" width="230" height="128" fill="#18181C" stroke="#2A2A30"/>
+  <text x="504" y="290" fill="#CCFF00" font-family="monospace" font-size="14">01 / INGEST</text>
+  <text x="504" y="324" fill="#F5F5F7" font-family="sans-serif" font-size="20" font-weight="600">Load &amp; Split</text>
+  <text x="504" y="354" fill="#A1A1AA" font-family="monospace" font-size="13">ingest.py · 1536-dim</text>
+
+  <line x1="714" y1="320" x2="758" y2="320" stroke="#CCFF00" stroke-width="2"/>
+  <rect x="758" y="256" width="230" height="128" fill="#18181C" stroke="#2A2A30"/>
+  <text x="778" y="290" fill="#CCFF00" font-family="monospace" font-size="14">02 / GUARD</text>
+  <text x="778" y="324" fill="#F5F5F7" font-family="sans-serif" font-size="20" font-weight="600">Sanitize Query</text>
+  <text x="778" y="354" fill="#A1A1AA" font-family="monospace" font-size="13">Injection &amp; Traversal</text>
+
+  <line x1="988" y1="320" x2="1032" y2="320" stroke="#CCFF00" stroke-width="2"/>
+  <rect x="1032" y="256" width="230" height="128" fill="#18181C" stroke="#2A2A30"/>
+  <text x="1052" y="290" fill="#CCFF00" font-family="monospace" font-size="14">03 / VECTOR</text>
+  <text x="1052" y="324" fill="#F5F5F7" font-family="sans-serif" font-size="20" font-weight="600">FAISS Top-4</text>
+  <text x="1052" y="354" fill="#A1A1AA" font-family="monospace" font-size="13">./faiss_index + cache</text>
+
+  <line x1="1262" y1="320" x2="1306" y2="320" stroke="#CCFF00" stroke-width="2"/>
+  <rect x="1306" y="256" width="214" height="128" fill="#CCFF00"/>
+  <text x="1326" y="290" fill="#161E00" font-family="monospace" font-size="14" font-weight="700">04 / EVAL</text>
+  <text x="1326" y="324" fill="#161E00" font-family="sans-serif" font-size="20" font-weight="700">Ragas Metrics</text>
+  <text x="1326" y="354" fill="#161E00" font-family="monospace" font-size="13">evals/thresholds.json</text>
+
+  <!-- Query Output Preview -->
+  <rect x="484" y="424" width="1036" height="392" fill="#18181C" stroke="#2A2A30"/>
+  <text x="514" y="468" fill="#CCFF00" font-family="monospace" font-size="15">STREAMLIT WORKBENCH &amp; MCP EVALUATION HARNESS</text>
+  <line x1="514" y1="488" x2="1490" y2="488" stroke="#2A2A30"/>
+  <rect x="514" y="516" width="976" height="60" fill="#131316" stroke="#2A2A30"/>
+  <text x="536" y="553" fill="#A1A1AA" font-family="monospace" font-size="18">&gt; query("How does FAISS retriever return grounded contexts?")</text>
+  <rect x="514" y="600" width="660" height="184" fill="#131316" stroke="#2A2A30"/>
+  <text x="536" y="636" fill="#CCFF00" font-family="monospace" font-size="14">GROUNDED RESPONSE DICT</text>
+  <text x="536" y="672" fill="#F5F5F7" font-family="sans-serif" font-size="17">Returns strict grounded answer synthesized only from top-4</text>
+  <text x="536" y="700" fill="#F5F5F7" font-family="sans-serif" font-size="17">retrieved chunks alongside exact source contexts for auditing.</text>
+  <text x="536" y="746" fill="#A1A1AA" font-family="monospace" font-size="14">Modules: app.py · rag.py · ingest.py · evals.py · benchmark.py</text>
+
+  <rect x="1194" y="600" width="296" height="184" fill="#1F1F24" stroke="#2A2A30"/>
+  <text x="1216" y="636" fill="#CCFF00" font-family="monospace" font-size="14">CI + QUALITY GATES</text>
+  <text x="1216" y="676" fill="#F5F5F7" font-family="monospace" font-size="15">✓ pytest + mypy</text>
+  <text x="1216" y="708" fill="#F5F5F7" font-family="monospace" font-size="15">✓ black + ruff + isort</text>
+  <text x="1216" y="740" fill="#F5F5F7" font-family="monospace" font-size="15">✓ MCP RAG Server hook</text>
+</svg>

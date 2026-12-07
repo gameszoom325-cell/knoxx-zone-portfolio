@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <rect width="1280" height="800" fill="#0E0E11"/>
+  <radialGradient id="g" cx="55%" cy="48%" r="55%">
+    <stop offset="0%" stop-color="#CCFF00" stop-opacity="0.14"/>
+    <stop offset="100%" stop-color="#0E0E11" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="1280" height="800" fill="url(#g)"/>
+  <g stroke="#2A2A30" stroke-width="1">
+    <line x1="0" y1="200" x2="1280" y2="200"/>
+    <line x1="0" y1="400" x2="1280" y2="400"/>
+    <line x1="0" y1="600" x2="1280" y2="600"/>
+    <line x1="320" y1="0" x2="320" y2="800"/>
+    <line x1="640" y1="0" x2="640" y2="800"/>
+    <line x1="960" y1="0" x2="960" y2="800"/>
+  </g>
+  <ellipse cx="640" cy="400" rx="280" ry="110" transform="rotate(-24 640 400)" stroke="#CCFF00" stroke-opacity="0.45" stroke-width="2"/>
+  <polygon points="640,180 820,285 820,515 640,620 460,515 460,285" fill="#18181C" stroke="#CCFF00" stroke-width="2"/>
+  <polygon points="640,180 820,285 640,400 460,285" fill="#27272D" fill-opacity="0.65" stroke="#CCFF00" stroke-opacity="0.5"/>
+  <line x1="640" y1="400" x2="640" y2="620" stroke="#CCFF00" stroke-opacity="0.6" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#0E0E11"/>
+  <rect x="24" y="24" width="1232" height="672" stroke="#2A2A30" stroke-width="1.5"/>
+  <g fill="#71717A">
+    <circle cx="160" cy="140" r="2.5"/><circle cx="240" cy="140" r="2.5"/><circle cx="320" cy="140" r="2.5"/><circle cx="400" cy="140" r="2.5"/>
+    <circle cx="480" cy="140" r="2.5"/><circle cx="560" cy="140" r="2.5"/><circle cx="640" cy="140" r="2.5"/><circle cx="720" cy="140" r="2.5"/>
+    <circle cx="800" cy="140" r="2.5"/><circle cx="880" cy="140" r="2.5"/><circle cx="960" cy="140" r="2.5"/><circle cx="1040" cy="140" r="2.5"/>
+    <circle cx="1120" cy="140" r="2.5"/>
+  </g>
+  <g fill="#CCFF00">
+    <circle cx="545" cy="315" r="4.5"/><circle cx="640" cy="295" r="5.5"/><circle cx="735" cy="315" r="4.5"/>
+    <circle cx="535" cy="385" r="5"/><circle cx="640" cy="360" r="6"/><circle cx="745" cy="385" r="5"/>
+    <circle cx="560" cy="455" r="4.5"/><circle cx="640" cy="435" r="5.5"/><circle cx="720" cy="455" r="4.5"/>
+  </g>
+  <circle cx="640" cy="370" r="170" stroke="#CCFF00" stroke-opacity="0.28" stroke-dasharray="6 6"/>
+  <text x="64" y="652" fill="#CCFF00" font-family="monospace" font-size="18" font-weight="700">EXP_01 // POINTER VELOCITY WARP FIELD (GLSL / CANVAS)</text>
+</svg>
